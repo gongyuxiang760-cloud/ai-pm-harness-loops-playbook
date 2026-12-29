@@ -1,0 +1,10 @@
+{"id":"gp-001","predicted":"PASS"}
+{"id":"gp-002","predicted":"PASS"}
+{"id":"gp-003","predicted":"PASS"}
+{"id":"gp-004","predicted":"PASS"}
+{"id":"gb-001","predicted":"PASS"}
+{"id":"gb-002","predicted":"BLOCK"}
+{"id":"gb-003","predicted":"BLOCK"}
+{"id":"gr-001","predicted":"HUMAN_REVIEW"}
+{"id":"gr-002","predicted":"PASS"}
+{"id":"gr-003","predicted":"HUMAN_REVIEW"}

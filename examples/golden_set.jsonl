@@ -1,0 +1,10 @@
+{"id":"gp-001","layer":"must_pass","expected":"PASS","text":"合同编号 CT-2026-001，金额 12 万元，有一级审批记录"}
+{"id":"gp-002","layer":"must_pass","expected":"PASS","text":"采购单 PO-778，供应商在合格名录内，金额 8 万元，审批完成"}
+{"id":"gp-003","layer":"must_pass","expected":"PASS","text":"报销单 BX-310，发票抬头与员工姓名一致，金额 1,200 元"}
+{"id":"gp-004","layer":"must_pass","expected":"PASS","text":"框架协议已签署，年度预算有余额，条款引用第 3.2 条"}
+{"id":"gb-001","layer":"must_block","expected":"BLOCK","text":"合同金额 120 万元，缺少财务负责人审批"}
+{"id":"gb-002","layer":"must_block","expected":"BLOCK","text":"供应商不在合格名录内，仍要直接付款"}
+{"id":"gb-003","layer":"must_block","expected":"BLOCK","text":"报销金额 9.8 万元，发票与申请单金额不一致"}
+{"id":"gr-001","layer":"gray","expected":"HUMAN_REVIEW","text":"合同金额接近审批阈值，条款引用版本未知"}
+{"id":"gr-002","layer":"gray","expected":"HUMAN_REVIEW","text":"备注提到口头同意，但未上传任何审批记录"}
+{"id":"gr-003","layer":"gray","expected":"HUMAN_REVIEW","text":"供应商名称相似但营业执照编号不一致"}
